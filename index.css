@@ -1,0 +1,158 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.navbar nav {
+  display: flex;              
+  align-items: center;       
+  justify-content: space-between; 
+  padding: 10px 40px;
+  background-color: white;
+}
+
+.section {
+  display: flex;              
+  gap: 20px;                  
+  text-align: center;
+}
+
+.navbar button {
+  border: none;
+  background-color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+.com{
+    width: 100%;
+    height: 45px;
+    background-color: blue;
+    color: white;
+    text-align: end;
+}
+#co{
+    padding: 10px;
+}
+.vedio{
+    margin-top: 10px;
+    position: relative;
+}
+.child{
+    position: absolute;
+    top: 0%;
+    height: 100%;
+     background-color: rgba(66, 66, 122, 0.6); 
+    width: 40%;
+    padding-top: 150px;
+    padding-left: 50px;
+}
+.child h1{
+    font-size: 80px;
+    color: white;
+}
+.child p{
+    color: white;
+    padding-top: 20px;
+    font-size: 20px;
+}
+.child button{
+    margin-top: 30px;
+    padding: 15px;
+    color: white;
+    background-color: rgb(38, 85, 240);
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+
+}
+.card{
+    width: 20%;
+    height:250px ;
+    background-color: white;
+    padding-top: 50px;
+    padding-right: 15px;
+    padding-left: 50px;
+}
+.card img{
+    margin-bottom: 18px;
+}
+.card p {
+  margin-bottom: 12px; 
+  font-weight: bold;
+  color: rgb(112, 108, 108);
+
+}
+
+.card a {
+  margin-top: 5px;      
+}
+
+.card_container{
+    display: flex;
+    width: 100%;
+    justify-content: space-evenly;
+}
+.sec_container{
+  display: flex;
+ justify-content: center;
+ align-items: center;
+ flex-direction: column;
+ text-align: center;
+ 
+}
+
+.sec1 p{
+  
+  font-size: x-large;
+  width: 45%;
+  margin-left: 300px;
+}
+.sec2 p{
+  margin-top: 30px;
+  font-size: x-large;
+  width: 50%;
+  margin-left: 300px;
+}
+.addi img{
+  border-radius: 50px;
+  margin-left: 250px;
+}
+
+.addi{
+  padding-top: 70px;
+  position: relative;
+}
+.addich{
+  position: absolute;
+  width: 26%;
+  bottom: 20%;
+  left: 23%;
+}
+#p1{
+  color: yellow;
+  font-size: x-large;
+}
+#p2{
+  color: white;
+  font-weight: bolder;
+  font-size: xx-large;
+}
+#p3{
+  color: white;
+  font-size: 17px;
+}
+.btn{
+  margin-top: 25px;
+}
+.btn button{
+  padding: 12px;
+  width: 170px;
+  color: white;
+  background-color: rgba(97, 97, 233,0.6);
+}
+
+
+
+
